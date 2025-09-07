@@ -1,0 +1,145 @@
+# Indian E‑Commerce Market: Data‑Driven Landscape (2025)
+
+**Prepared for:** Ashish Singh
+**Date:** September 4, 2025
+**Scope:** Indian B2C/B2B marketplaces and D2C platforms; strategies, KPIs, and seasonal dynamics relevant to analytics projects.
+
+---
+
+## 1) Key Players & Business Models
+
+| Platform     | Parent                                | Primary Model(s)                                             | Core Categories                                        | Notable Differentiators                                                                            |
+| ------------ | ------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------ | -------------------------------------------------------------------------------------------------- |
+| Flipkart     | Walmart (majority)                    | Marketplace (B2C), 1P in select categories; fintech/NBFC arm | Mobiles, electronics, fashion (via Myntra), appliances | Kirana last‑mile network; aggressive festive events (Big Billion Days); ads & fintech monetization |
+| Amazon India | Amazon                                | Marketplace (B2C, B2B via Amazon Business), 1P in key lines  | Smartphones, electronics, home, FMCG, groceries        | Prime/Logistics depth, multilingual UI, quick‑commerce pilots; strong seller services              |
+| Meesho       | Independent (SoftBank, Peak XV, etc.) | Zero‑commission marketplace (B2C), social commerce roots     | Value fashion, home, long‑tail unbranded SKUs          | Tier‑2/3+ focus, ultra‑low AOV, cost‑lean ops, cash‑flow positive posture                          |
+| Myntra       | Flipkart Group                        | Marketplace (B2C), house brands (D2C)                        | Fashion, beauty                                        | Fashion discovery, creator/content commerce, premium/international labels                          |
+| Ajio         | Reliance Retail                       | Marketplace + 1P (B2C), quick fashion delivery (Ajio Rush)   | Fashion, footwear, accessories                         | Reliance ecosystem, private labels, 4‑hour delivery in select cities                               |
+| Nykaa        | FSN E‑Commerce                        | Omnichannel: marketplace + D2C brands + retail stores        | Beauty, personal care, fashion                         | Owned brands (e.g., Kay Beauty), influencer content, offline+online integration                    |
+
+**Market structure:** Generalist marketplaces (Flipkart/Amazon) anchor electronics & mass retail; vertical specialists (Myntra, Ajio, Nykaa) drive category depth and margin; value‑led challenger (Meesho) scales non‑metro demand.
+
+---
+
+## 2) Data‑Driven Strategies in Use
+
+**Personalization & Growth**
+
+* Behavioral/affinity modeling for product ranking, recommendations, and bundling (cross‑sell/upsell).
+* Multilingual UX, vernacular search, and video/image‑rich PDPs for conversion uplift.
+* Lifecycle CRM: event‑driven journeys (first‑to‑second order, churn‑winback) using RFM/LTV segments.
+
+**Dynamic Pricing & Promotion Science**
+
+* Elasticity‑aware pricing (item × region × time), competitor scraping, and promo guardrails (floor/ceiling, cannibalization rules).
+* A/B and multi‑armed bandit testing for deal placement, coupon values, and ad slotting.
+
+**Supply Chain & Logistics Optimization**
+
+* Demand forecasting at SKU‑pincode granularity; safety‑stock and reorder policies tuned to service‑level targets.
+* Network design models: FC/DA allocation, ship‑from‑store, dark stores/quick‑commerce nodes.
+* Last‑mile optimization: micro‑clustering, route planning, address intelligence, courier mix optimization; return‑prevention and reverse‑logistics scoring.
+
+**Monetization & Ecosystem**
+
+* Retail media (CPC/CPM/CPA ads) powered by intent and incrementality measurement.
+* Embedded finance: pay‑later/EMI, co‑lending for sellers, risk scoring with alternative data.
+
+---
+
+## 3) Core Metrics for E‑Commerce Analytics
+
+**Sales & Growth**
+
+* **Revenue / GMV**, **Units**, **Orders**, **AOV** (GMV ÷ orders), **Take‑rate** (net revenue ÷ GMV), **Category mix**.
+
+**Customer**
+
+* **New vs. Repeat**, **Repeat Purchase Rate**, **Retention/Churn** (D30/D90), **LTV** (GM × margin × retention – CAC), **CAC** (paid + incentives/credits), **Referral share**.
+
+**Marketing**
+
+* **Impressions → CTR → CVR** funnel; **CPC/CPM/CPA/ROAS/ROMI**; **Attribution** (media‑mix + incrementality lift); **Retail media** yield.
+
+**Operations**
+
+* **Fill rate**, **Ship SLA adherence**, **Order‑to‑dispatch time**, **On‑time delivery** (OTD), **Last‑mile cost per order**, **Cancellation/Return rate**, **RTO%**, **Inventory turns/DOH**, **Defect rate**.
+
+**Trust & Experience**
+
+* **NPS/CSAT**, **Product quality score**, **Claim rate**, **Seller defect rate**, **Ticket resolution TAT**.
+
+---
+
+## 4) Seasonal Sales Impact (Festive Playbooks)
+
+**What happens during Big Events (BBD, Great Indian Festival, Ajio/Myntra End‑of‑Season, Meesho Mega Blockbuster):**
+
+* **Volume surge**: 2–4× baseline orders in week‑1; supply chains pre‑position inventory to priority pincodes.
+* **Price architecture**: tiered discounts (teaser → event peak → tail), bank/UPI offers, exchange/EMI—managed via guardrails to protect gross margin.
+* **Media mix**: heavy retargeting and retail‑media boosts; creator‑led content for fashion/beauty; app‑only drops.
+* **Ops war‑room**: capacity augments (temp labor, extra line‑hauls), dynamic courier throttling, real‑time SLA/delay dashboards.
+* **Risk controls**: fraud/RTO spikes handled with tightened address/risk scores; markdown clearance tactics for post‑event tail.
+
+**Analyst notes on recent seasons**
+
+* Festive 2024 clocked record GMV (₹1 lakh+ crore across platforms) with week‑1 alone contributing a majority of sales; Flipkart reported double‑digit customer/revenue growth, Amazon reported 1.4B visits and seller milestones.
+* Fashion verticals (Myntra/Ajio) leaned on influencer drops and private labels; beauty (Nykaa) scaled owned brands alongside marketplace.
+* Value growth (Meesho) continued from non‑metros with ultra‑low AOV and high order counts; logistics scaled with cost‑lean playbooks.
+
+---
+
+## 5) What This Means for Your Data Analysis Work
+
+**A. KPI Set to Implement**
+
+* **Commercial**: GMV, Net Revenue, Take‑rate, AOV, Contribution Margin after fulfillment & returns.
+* **Customer**: Cohort Retention (week/month), LTV by segment, CAC/Payback, Cross‑sell index.
+* **Marketing**: ROAS by channel/campaign, Incrementality (geo‑split or PSA tests), Retail‑media lift.
+* **Ops**: OTD, Fulfillment cost/order, RTO%, Return reason code tree, Inventory DOH by node.
+
+**B. Starter Dashboards (suggested widgets)**
+
+1. **Growth & Mix**: GMV vs Orders, AOV, Category mix, New vs Repeat.
+2. **Funnel**: Impression→Click→Add‑to‑Cart→Purchase with drop‑off heatmap.
+3. **Cohorts**: Month‑start cohorts tracking retention, AOV, gross margin.
+4. **SLA & Cost**: OTD by lane/pincode, last‑mile cost heatmap, return/RTO choropleth.
+5. **Festive Command Center**: Real‑time orders, backlog, delay reasons; promo ROI; fraud/RTO alerts.
+
+**C. Analysis Playbooks**
+
+* **Pricing/Promo**: Estimate own‑price elasticity; simulate markdown ladders; run bandit tests on bank‑offer depth.
+* **Inventory**: ABC‑XYZ + demand variance to set safety stock; reroute to FCs by forecast error & SLA risk.
+* **Logistics**: Build ETA models; optimize courier assignment with SLA × cost × NPS objective; address quality scoring.
+* **Customer**: Propensity‑to‑repeat/return models; CLV‑based bid caps for paid media; churn prevention triggers.
+
+**D. Data Model (minimal)**
+
+* **Fact tables**: `fact_orders`, `fact_line_items`, `fact_sessions_ads`, `fact_fulfillment_events`, `fact_returns`.
+* **Dims**: `dim_customer`, `dim_seller`, `dim_sku`, `dim_geo_pincode`, `dim_promo`.
+* **Keys/Grain**: order\_line\_id × day × pincode; ensure idempotent event ingestion with event\_time & source.
+
+---
+
+## 6) Appendix: Quick Reference Metrics & Formulas
+
+* **AOV** = GMV ÷ Orders
+* **Take‑rate** = Net Revenue ÷ GMV
+* **Repeat Purchase Rate** = Repeat Customers ÷ Active Customers (period)
+* **Retention\_t** = Active Cohort at t ÷ Cohort start size
+* **OTD%** = On‑time Deliveries ÷ Delivered Orders
+* **RTO%** = RTO Orders ÷ Shipped Orders
+* **Inventory Turns** = COGS ÷ Avg Inventory Value
+* **ROMI** = Incremental Profit ÷ Marketing Spend
+
+---
+
+### Visual Notes (for future charts)
+
+* Plot weekly GMV vs. baseline around festive windows to show uplift.
+* Heatmap AOV & return rate by category × pincode tier.
+* Waterfall: GMV → net of cancellations → returns → net revenue → contribution margin.
+
+---
+
+*End of report.*
